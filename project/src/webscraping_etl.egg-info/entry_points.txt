@@ -1,0 +1,2 @@
+[console_scripts]
+webscraping-etl = etl.__main__:main

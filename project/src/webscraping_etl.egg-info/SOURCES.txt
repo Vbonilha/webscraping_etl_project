@@ -1,0 +1,17 @@
+LICENSE
+README.md
+pyproject.toml
+src/etl/__init__.py
+src/etl/__main__.py
+src/etl/extract.py
+src/etl/load.py
+src/etl/pipeline.py
+src/etl/settings.py
+src/etl/transform.py
+src/webscraping_etl.egg-info/PKG-INFO
+src/webscraping_etl.egg-info/SOURCES.txt
+src/webscraping_etl.egg-info/dependency_links.txt
+src/webscraping_etl.egg-info/entry_points.txt
+src/webscraping_etl.egg-info/requires.txt
+src/webscraping_etl.egg-info/top_level.txt
+tests/test_transform.py
