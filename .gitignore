@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+
+# Virtual env
+.venv/
+venv/
+
+# Env
+.env
+
+# Data gerada
+/data/raw/
+/data/processed/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
